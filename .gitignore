@@ -1,0 +1,13 @@
+# Never commit course materials
+*.pdf
+*.zip
+*.mp4
+*.mov
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
